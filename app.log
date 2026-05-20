@@ -1,0 +1,71 @@
+2026-05-20 14:53:41,651 - Will watch for changes in these directories: ['C:\\DA\\ml-fastapi']
+2026-05-20 14:53:41,653 - Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-05-20 14:53:41,654 - Started reloader process [30152] using WatchFiles
+2026-05-20 14:53:45,591 - Started server process [1428]
+2026-05-20 14:53:45,596 - Waiting for application startup.
+2026-05-20 14:53:45,597 - Application startup complete.
+2026-05-20 21:23:20,985 - Will watch for changes in these directories: ['C:\\DA\\ml-fastapi']
+2026-05-20 21:23:20,986 - Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-05-20 21:23:20,988 - Started reloader process [20252] using WatchFiles
+2026-05-20 21:23:23,180 - Started server process [26548]
+2026-05-20 21:23:23,188 - Waiting for application startup.
+2026-05-20 21:23:23,189 - Application startup complete.
+2026-05-20 21:24:16,973 - Prediction: 1
+2026-05-20 21:24:17,059 - 3 changes detected
+2026-05-20 21:25:00,959 - Prediction: 1
+2026-05-20 21:25:01,055 - 3 changes detected
+2026-05-20 21:25:27,732 - Prediction: 1
+2026-05-20 21:25:27,901 - 3 changes detected
+2026-05-20 21:28:10,152 - Prediction: 1
+2026-05-20 21:28:10,217 - 3 changes detected
+2026-05-20 21:35:16,409 - 1 change detected
+2026-05-20 21:35:16,773 - 1 change detected
+2026-05-20 21:35:17,289 - 1 change detected
+2026-05-20 21:35:18,964 - 1 change detected
+2026-05-20 21:35:27,287 - 1 change detected
+2026-05-20 21:35:27,644 - 1 change detected
+2026-05-20 21:35:29,167 - 1 change detected
+2026-05-20 21:35:33,052 - 1 change detected
+2026-05-20 21:35:33,504 - 1 change detected
+2026-05-20 21:35:33,864 - 1 change detected
+2026-05-20 21:35:34,216 - 1 change detected
+2026-05-20 21:35:34,569 - 1 change detected
+2026-05-20 21:35:34,934 - 1 change detected
+2026-05-20 21:35:35,290 - 1 change detected
+2026-05-20 21:35:35,643 - 1 change detected
+2026-05-20 21:35:36,000 - 1 change detected
+2026-05-20 21:35:36,362 - 1 change detected
+2026-05-20 21:35:36,722 - 1 change detected
+2026-05-20 21:35:37,075 - 1 change detected
+2026-05-20 21:35:37,430 - 1 change detected
+2026-05-20 21:35:37,795 - 1 change detected
+2026-05-20 21:35:38,149 - 1 change detected
+2026-05-20 21:35:38,507 - 1 change detected
+2026-05-20 21:35:38,862 - 1 change detected
+2026-05-20 21:35:39,216 - 1 change detected
+2026-05-20 21:35:39,569 - 1 change detected
+2026-05-20 21:35:39,923 - 1 change detected
+2026-05-20 21:35:44,261 - 1 change detected
+2026-05-20 21:35:44,622 - 1 change detected
+2026-05-20 21:35:49,408 - 1 change detected
+2026-05-20 21:35:49,760 - 1 change detected
+2026-05-20 21:35:50,624 - 1 change detected
+2026-05-20 21:35:50,976 - 1 change detected
+2026-05-20 21:36:09,084 - 1 change detected
+2026-05-20 21:36:09,438 - 1 change detected
+2026-05-20 21:36:09,792 - 1 change detected
+2026-05-20 21:36:10,146 - 1 change detected
+2026-05-20 21:36:10,510 - 1 change detected
+2026-05-20 21:36:10,861 - 1 change detected
+2026-05-20 21:36:11,224 - 1 change detected
+2026-05-20 21:36:11,577 - 1 change detected
+2026-05-20 21:36:11,940 - 1 change detected
+2026-05-20 21:36:12,304 - 1 change detected
+2026-05-20 21:36:12,666 - 1 change detected
+2026-05-20 21:36:13,021 - 1 change detected
+2026-05-20 21:36:13,375 - 1 change detected
+2026-05-20 21:36:13,731 - 1 change detected
+2026-05-20 21:36:14,092 - 1 change detected
+2026-05-20 21:36:14,503 - 2 changes detected
+2026-05-20 21:36:16,780 - 1 change detected
+2026-05-20 21:36:18,747 - 1 change detected
